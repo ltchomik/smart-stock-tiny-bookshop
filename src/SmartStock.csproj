@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <AssemblyName>SmartStock</AssemblyName>
+    <BepInEx Condition="'$(BepInEx)'==''">C:\Program Files (x86)\Steam\steamapps\common\Tiny Bookshop\BepInEx</BepInEx>
+    <Version>1.3.0-beta.1</Version>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\model\*.cs;..\panel\*.cs" />
+    <Reference Include="$(BepInEx)\core\BepInEx*.dll;$(BepInEx)\core\Il2CppInterop.Runtime.dll;$(BepInEx)\core\Il2CppInterop.Common.dll;$(BepInEx)\interop\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

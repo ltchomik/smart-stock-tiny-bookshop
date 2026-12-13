@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Optimizer.cs" />
+    <Compile Include="../History.cs" />
+    <Compile Include="../DayEffects.cs" />
+    <Compile Include="../ShelfPlan.cs" />
+  </ItemGroup>
+</Project>
