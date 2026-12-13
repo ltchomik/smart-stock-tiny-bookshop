@@ -2,6 +2,10 @@
 
 Smart Stock suggests a shelf mix for the destination you choose. It weighs your available books, shelf space, local sales history and current effects to estimate which mix will earn the most coins from books. You can stock by hand or apply the suggestion in one click.
 
+![Tiny Bookshop shelf beside the Smart Stock panel, showing current and recommended quantities by genre at the University](docs/smart-stock-university-preview.jpg)
+
+*Smart Stock in action at the University. Coin figures are estimates, not actual sales.*
+
 ## Download
 
 [Get Smart Stock v1.3.0 Beta](https://github.com/ltchomik/smart-stock-tiny-bookshop/releases/tag/v1.3.0-beta). Under **Assets**, choose **SmartStock-v1.3.0-Beta-Win64.zip** to install. The release also includes a separate source ZIP and SHA-256 checksums. GitHub's automatically generated "Source code" archives are not the Windows package.
